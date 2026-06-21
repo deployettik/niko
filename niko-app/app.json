@@ -1,0 +1,61 @@
+{
+  "expo": {
+    "name": "Niko",
+    "slug": "niko-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#05060B",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.akil.niko",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Niko ile sesli konuşabilmen için mikrofona ihtiyacımız var.",
+        "NSSpeechRecognitionUsageDescription": "Söylediklerini Niko'nun anlaması için konuşma tanıma kullanılır."
+      }
+    },
+    "android": {
+      "package": "com.akil.niko",
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#05060B",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Niko ile sesli konuşabilmen için mikrofona ihtiyacımız var.",
+          "speechRecognitionPermission": "Söylediklerini Niko'nun anlaması için konuşma tanıma kullanılır.",
+          "androidSpeechServicePackages": [
+            "com.google.android.googlequicksearchbox"
+          ]
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ],
+      "expo-audio"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "d6b1ed19-e106-4327-a25f-e414af2a155c"
+      }
+    },
+    "owner": "hazal.ozkan"
+  }
+}

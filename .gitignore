@@ -1,0 +1,28 @@
+# Bağımlılıklar
+node_modules/
+**/node_modules/
+
+# GİZLİ ANAHTARLAR — asla pushlama
+secrets.json
+**/secrets.json
+.env
+**/.env
+*.key
+*.pem
+
+# Expo / build
+.expo/
+**/.expo/
+dist/
+**/dist/
+web-build/
+*.apk
+*.aab
+*.hbc
+
+# Loglar / sistem
+*.log
+npm-debug.*
+.DS_Store
+Thumbs.db
+.claude/
